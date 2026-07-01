@@ -1,2 +1,3 @@
 # Port Scanner 
-Image encryption and decryption application using pixel manipulation techniques.
+Design a user-friendly GUI that dynamically evaluates password strength.
+Educate users on secure password creation practices.
